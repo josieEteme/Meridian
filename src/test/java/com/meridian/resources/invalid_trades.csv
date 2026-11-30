@@ -1,0 +1,23 @@
+trade_id,instrument_id,instrument_type,trade_date,buyer,seller,quantity,price,trade_status
+TRDA1B2C3D4E5,MRCX,Equity,2026-01-05,Alder Brokerage,Birch Securities,100,152.30,SETTLED
+TRX-A1B2C3D4E5,IGTC,ETF,2026-01-06,Cedar Capital,Alder Brokerage,250,98.45,PENDING
+TRD-A1B2C3,NXCM,Bond,2026-01-07,Birch Securities,Cedar Capital,500,101.20,EXECUTED
+TRD-G1H2I3J4K5,VNTS,Equity,2026-01-08,Alder Brokerage,Cedar Capital,300,47.85,SETTLED
+trd-A1B2C3D4E5,ORNM,ETF,2026-01-09,Cedar Capital,Birch Securities,150,63.10,CANCELLED
+TRD-B000000001,BLHV,Bond,Jan 13 2026,Alder Brokerage,Birch Securities,1000,99.75,REJECTED
+TRD-B000000002,EVST,Equity,20260114,Birch Securities,Cedar Capital,200,212.40,PENDING
+TRD-B000000003,GLDT,ETF,2026-1-15,Cedar Capital,Alder Brokerage,400,120.00,SETTLED
+TRD-B000000004,FNDX,Bond,2026/01/12,Alder Brokerage,Cedar Capital,750,100.50,EXECUTED
+TRD-B000000005,MRCX,Equity,2026-02-31,Birch Securities,Alder Brokerage,100,152.30,SETTLED
+TRD-B000000006,IGTC,ETF,2026-13-05,Cedar Capital,Birch Securities,250,98.45,PENDING
+TRD-B000000007,NXCM,Bond,13/13/2026,Alder Brokerage,Cedar Capital,500,101.20,EXECUTED
+TRD-C000000001,VNTS,Equity,2026-01-16,Birch Securities,Cedar Capital,abc,150.00,SETTLED
+TRD-C000000002,ORNM,ETF,2026-01-19,Cedar Capital,Alder Brokerage,ten,88.10,PENDING
+TRD-C000000003,BLHV,Bond,2026-01-20,Alder Brokerage,Birch Securities,100.5,97.30,CANCELLED
+TRD-C000000004,EVST,Equity,2026-01-21,Birch Securities,Alder Brokerage,"1,000",150.00,REJECTED
+TRD-C000000005,GLDT,ETF,2026-01-22,Cedar Capital,Birch Securities,12.5.3,150.00,SETTLED
+TRD-D000000001,FNDX,Bond,2026-01-23,Alder Brokerage,Cedar Capital,300,free,PENDING
+TRD-D000000002,MRCX,Equity,2026-01-26,Birch Securities,Cedar Capital,500,abc,EXECUTED
+TRD-D000000003,IGTC,ETF,2026-01-27,Cedar Capital,Alder Brokerage,600,$99.50,SETTLED
+TRD-D000000004,NXCM,Bond,2026-01-28,Alder Brokerage,Birch Securities,500,1e3,CANCELLED
+TRD-D000000005,VNTS,Equity,2026-01-29,Birch Securities,Alder Brokerage,300,.50,REJECTED

@@ -1,0 +1,582 @@
+2026-11-28 11:24:24 INFO: ----Application Started----
+2026-11-28 11:24:24 INFO: READING csv file: 
+2026-11-28 11:24:24 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-28 11:24:24 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-28 11:24:24 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-28 11:24:24 ERROR: price_outOf_range: 23
+2026-11-28 11:24:24 ERROR: negative_price: 23
+2026-11-28 11:24:24 ERROR: missing_buyer: 11
+2026-11-28 11:24:24 ERROR: missing_instrument_id: 88
+2026-11-28 11:24:24 ERROR: missing_seller: 22
+2026-11-28 11:24:24 INFO: ----Application Ended----
+2026-11-29 19:16:27 INFO: READING csv file: 
+2026-11-29 19:16:27 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 19:16:27 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 19:16:27 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:26:40 INFO: READING csv file: 
+2026-11-29 19:26:40 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 19:26:40 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 19:26:40 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:28:16 INFO: READING csv file: 
+2026-11-29 19:28:16 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 19:28:16 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 19:28:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:32:59 INFO: READING csv file: 
+2026-11-29 19:32:59 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 19:32:59 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 19:32:59 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:34:01 INFO: READING csv file: 
+2026-11-29 19:34:01 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 19:34:01 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:34:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:40:05 INFO: READING csv file: 
+2026-11-29 19:40:06 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 19:40:06 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:40:06 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:45:35 INFO: READING csv file: 
+2026-11-29 19:45:36 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 19:45:36 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:45:36 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:46:04 INFO: READING csv file: 
+2026-11-29 19:46:05 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 19:46:05 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:46:05 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:46:44 INFO: READING csv file: 
+2026-11-29 19:46:45 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 19:46:45 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:46:45 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:47:07 INFO: READING csv file: 
+2026-11-29 19:47:07 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 19:47:07 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 19:47:07 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:47:40 INFO: READING csv file: 
+2026-11-29 19:47:42 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 19:47:42 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:47:42 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:52:19 INFO: READING csv file: 
+2026-11-29 19:52:21 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 19:52:21 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 19:52:21 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 19:53:19 INFO: READING csv file: 
+2026-11-29 19:53:20 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 19:53:20 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 19:53:20 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:01:56 INFO: READING csv file: 
+2026-11-29 20:01:56 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:01:56 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:01:56 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:06:30 INFO: READING csv file: 
+2026-11-29 20:06:30 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:06:30 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:06:30 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:09:22 INFO: READING csv file: 
+2026-11-29 20:09:22 INFO: LOADED: 6 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:09:22 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:09:22 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:16:11 INFO: READING csv file: 
+2026-11-29 20:16:11 INFO: LOADED: 6 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:16:11 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:16:11 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:16:42 INFO: READING csv file: 
+2026-11-29 20:16:44 INFO: LOADED: 6 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:16:44 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:16:44 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:20:37 INFO: READING csv file: 
+2026-11-29 20:20:40 INFO: LOADED: 6 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:20:40 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 20:20:40 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:37:30 INFO: READING csv file: 
+2026-11-29 20:37:31 INFO: LOADED: 6 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:37:32 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:37:32 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:40:20 INFO: READING csv file: 
+2026-11-29 20:40:23 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:40:23 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:40:23 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:42:06 INFO: READING csv file: 
+2026-11-29 20:42:09 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 20:42:10 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 20:42:10 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:43:08 INFO: READING csv file: 
+2026-11-29 20:43:09 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 20:43:10 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:43:10 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:50:59 INFO: READING csv file: 
+2026-11-29 20:50:59 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 20:51:00 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:51:00 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:52:15 INFO: READING csv file: 
+2026-11-29 20:52:15 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 20:52:15 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:52:15 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:52:51 INFO: READING csv file: 
+2026-11-29 20:52:51 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 20:52:51 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:52:51 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:53:23 INFO: READING csv file: 
+2026-11-29 20:53:24 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 20:53:24 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:53:24 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:56:53 INFO: READING csv file: 
+2026-11-29 20:56:54 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 20:56:54 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:56:54 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:57:12 INFO: READING csv file: 
+2026-11-29 20:57:13 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 20:57:13 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 20:57:13 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:57:34 INFO: READING csv file: 
+2026-11-29 20:57:34 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 20:57:34 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:57:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:58:15 INFO: READING csv file: 
+2026-11-29 20:58:16 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 20:58:16 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 20:58:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:58:34 INFO: READING csv file: 
+2026-11-29 20:58:34 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 20:58:34 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:58:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:58:51 INFO: READING csv file: 
+2026-11-29 20:58:52 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 20:58:52 INFO: LOADED CLEAN TRADES: 1 rows, 9 cols after validation checks
+2026-11-29 20:58:52 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:59:18 INFO: ----Application Started----
+2026-11-29 20:59:18 INFO: READING csv file: 
+2026-11-29 20:59:18 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 20:59:18 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 20:59:18 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 20:59:18 ERROR: price_outOf_range: 23
+2026-11-29 20:59:18 ERROR: negative_price: 23
+2026-11-29 20:59:18 ERROR: duplicate_trade_id: 48
+2026-11-29 20:59:18 ERROR: missing_buyer: 11
+2026-11-29 20:59:18 ERROR: missing_instrument_type: 88
+2026-11-29 20:59:18 ERROR: missing_seller: 22
+2026-11-29 20:59:18 INFO: ----Application Ended----
+2026-11-29 21:00:17 INFO: ----Application Started----
+2026-11-29 21:00:17 INFO: READING csv file: 
+2026-11-29 21:00:17 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 21:00:17 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 21:00:17 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:00:17 ERROR: price_outOf_range: 23
+2026-11-29 21:00:17 ERROR: negative_price: 23
+2026-11-29 21:00:17 ERROR: duplicate_trade_id: 48
+2026-11-29 21:00:17 ERROR: missing_buyer: 11
+2026-11-29 21:00:17 ERROR: missing_instrument_type: 88
+2026-11-29 21:00:17 ERROR: missing_seller: 22
+2026-11-29 21:00:17 INFO: ----Application Ended----
+2026-11-29 21:02:42 INFO: ----Application Started----
+2026-11-29 21:02:42 INFO: READING csv file: 
+2026-11-29 21:02:42 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 21:02:42 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 21:02:42 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:02:42 ERROR: price_outOf_range: 23
+2026-11-29 21:02:42 ERROR: negative_price: 23
+2026-11-29 21:02:42 ERROR: duplicate_trade_id: 48
+2026-11-29 21:02:42 ERROR: missing_buyer: 11
+2026-11-29 21:02:42 ERROR: missing_instrument_type: 88
+2026-11-29 21:02:42 ERROR: missing_seller: 22
+2026-11-29 21:02:42 INFO: ----Application Ended----
+2026-11-29 21:05:43 INFO: ----Application Started----
+2026-11-29 21:05:43 INFO: READING csv file: 
+2026-11-29 21:05:44 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 21:05:44 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 21:05:44 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:05:44 ERROR: price_outOf_range: 23
+2026-11-29 21:05:44 ERROR: negative_price: 23
+2026-11-29 21:05:44 ERROR: duplicate_trade_id: 48
+2026-11-29 21:05:44 ERROR: missing_buyer: 11
+2026-11-29 21:05:44 ERROR: missing_instrument_type: 88
+2026-11-29 21:05:44 ERROR: missing_seller: 22
+2026-11-29 21:05:44 INFO: ----Application Ended----
+2026-11-29 21:25:16 INFO: READING csv file: 
+2026-11-29 21:25:17 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:25:17 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:25:17 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:26:23 INFO: READING csv file: 
+2026-11-29 21:26:23 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:26:23 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:26:23 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:27:12 INFO: READING csv file: 
+2026-11-29 21:27:12 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:27:12 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:27:12 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:27:47 INFO: READING csv file: 
+2026-11-29 21:27:48 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:27:48 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:27:48 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:29:06 INFO: READING csv file: 
+2026-11-29 21:29:07 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:29:07 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:29:07 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:30:04 INFO: READING csv file: 
+2026-11-29 21:30:06 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:30:07 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:30:07 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:31:32 INFO: READING csv file: 
+2026-11-29 21:31:34 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:31:34 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:31:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:35:04 INFO: READING csv file: 
+2026-11-29 21:35:05 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 21:35:05 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:35:05 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:37:41 INFO: READING csv file: 
+2026-11-29 21:37:41 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 21:37:41 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-29 21:37:41 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:37:53 INFO: READING csv file: 
+2026-11-29 21:37:54 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 21:37:54 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-29 21:37:54 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:38:07 INFO: READING csv file: 
+2026-11-29 21:38:08 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 21:38:08 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 21:38:08 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:38:33 INFO: READING csv file: 
+2026-11-29 21:38:34 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 21:38:34 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-29 21:38:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:38:56 INFO: ----Application Started----
+2026-11-29 21:38:56 INFO: READING csv file: 
+2026-11-29 21:38:56 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 21:38:56 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 21:38:56 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 21:38:56 ERROR: price_outOf_range: 26
+2026-11-29 21:38:56 ERROR: negative_price: 23
+2026-11-29 21:38:56 ERROR: duplicate_trade_id: 48
+2026-11-29 21:38:56 ERROR: missing_buyer: 11
+2026-11-29 21:38:56 ERROR: missing_instrument_type: 88
+2026-11-29 21:38:56 ERROR: missing_seller: 22
+2026-11-29 21:38:56 INFO: ----Application Ended----
+2026-11-29 22:10:34 INFO: ----Application Started----
+2026-11-29 22:10:34 INFO: READING csv file: 
+2026-11-29 22:10:35 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 22:10:35 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 22:10:35 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 22:10:35 ERROR: price_outOf_range: 26
+2026-11-29 22:10:35 ERROR: negative_price: 23
+2026-11-29 22:10:35 ERROR: duplicate_trade_id: 48
+2026-11-29 22:10:35 ERROR: missing_buyer: 11
+2026-11-29 22:10:35 ERROR: missing_instrument_id: 88
+2026-11-29 22:10:35 ERROR: missing_seller: 22
+2026-11-29 22:10:35 INFO: ----Application Ended----
+2026-11-29 22:24:04 INFO: ----Application Started----
+2026-11-29 22:24:04 INFO: READING csv file: 
+2026-11-29 22:24:05 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 22:24:05 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 22:24:05 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 22:24:05 ERROR: price_outOf_range: 26
+2026-11-29 22:24:05 ERROR: negative_price: 23
+2026-11-29 22:24:05 ERROR: duplicate_trade_id: 48
+2026-11-29 22:24:05 ERROR: missing_buyer: 11
+2026-11-29 22:24:05 ERROR: missing_instrument_id: 88
+2026-11-29 22:24:05 ERROR: missing_seller: 22
+2026-11-29 22:24:05 INFO: ----Application Ended----
+2026-11-29 22:25:19 INFO: ----Application Started----
+2026-11-29 22:25:20 INFO: READING csv file: 
+2026-11-29 22:25:20 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 22:25:20 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 22:25:20 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 22:25:20 ERROR: price_outOf_range: 26
+2026-11-29 22:25:20 ERROR: negative_price: 23
+2026-11-29 22:25:20 ERROR: duplicate_trade_id: 48
+2026-11-29 22:25:20 ERROR: missing_buyer: 11
+2026-11-29 22:25:20 ERROR: missing_instrument_id: 88
+2026-11-29 22:25:20 ERROR: missing_seller: 22
+2026-11-29 22:25:20 INFO: ----Application Ended----
+2026-11-29 22:41:52 INFO: READING csv file: 
+2026-11-29 22:41:53 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 22:41:53 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 22:41:53 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 22:44:39 INFO: READING csv file: 
+2026-11-29 22:44:40 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 22:44:40 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 22:44:40 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 22:44:47 INFO: ----Application Started----
+2026-11-29 22:44:47 INFO: READING csv file: 
+2026-11-29 22:44:48 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 22:44:48 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 22:44:48 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 22:44:48 ERROR: price_outOf_range: 26
+2026-11-29 22:44:48 ERROR: non_iso_dates: 96
+2026-11-29 22:44:48 ERROR: negative_price: 23
+2026-11-29 22:44:48 ERROR: duplicate_trade_id: 48
+2026-11-29 22:44:48 ERROR: missing_buyer: 11
+2026-11-29 22:44:48 ERROR: missing_instrument_id: 88
+2026-11-29 22:44:48 ERROR: missing_seller: 22
+2026-11-29 22:44:48 INFO: ----Application Ended----
+2026-11-29 23:05:33 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:05:34 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:05:34 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:05:34 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:05:34 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:05:34 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:05:34 INFO: READING csv file: 
+2026-11-29 23:05:34 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 23:05:34 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 23:05:34 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:15 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:16 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:16 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:16 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:16 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:16 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:16 INFO: READING csv file: 
+2026-11-29 23:07:16 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 23:07:16 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 23:07:16 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:54 INFO: ----Application Started----
+2026-11-29 23:07:54 INFO: READING csv file: 
+2026-11-29 23:07:55 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 23:07:55 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 23:07:55 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:07:55 ERROR: price_outOf_range: 26
+2026-11-29 23:07:55 ERROR: non_iso_dates: 96
+2026-11-29 23:07:55 ERROR: negative_price: 23
+2026-11-29 23:07:55 ERROR: duplicate_trade_id: 48
+2026-11-29 23:07:55 ERROR: missing_buyer: 11
+2026-11-29 23:07:55 ERROR: missing_instrument_id: 88
+2026-11-29 23:07:55 ERROR: missing_seller: 22
+2026-11-29 23:07:55 INFO: ----Application Ended----
+2026-11-29 23:09:07 INFO: ----Application Started----
+2026-11-29 23:09:07 INFO: READING csv file: 
+2026-11-29 23:09:08 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 23:09:08 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 23:09:08 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:09:08 ERROR: price_outOf_range: 26
+2026-11-29 23:09:08 ERROR: non_iso_dates: 96
+2026-11-29 23:09:08 ERROR: negative_price: 23
+2026-11-29 23:09:08 ERROR: duplicate_trade_id: 48
+2026-11-29 23:09:08 ERROR: missing_buyer: 11
+2026-11-29 23:09:08 ERROR: missing_instrument_id: 88
+2026-11-29 23:09:08 ERROR: missing_seller: 22
+2026-11-29 23:09:08 INFO: ----Application Ended----
+2026-11-29 23:10:24 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:25 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:25 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:25 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:25 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:25 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:25 INFO: READING csv file: 
+2026-11-29 23:10:25 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 23:10:25 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 23:10:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:35 INFO: ----Application Started----
+2026-11-29 23:10:35 INFO: READING csv file: 
+2026-11-29 23:10:35 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 23:10:35 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 23:10:35 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:10:35 ERROR: price_outOf_range: 26
+2026-11-29 23:10:35 ERROR: non_iso_dates: 96
+2026-11-29 23:10:35 ERROR: negative_price: 23
+2026-11-29 23:10:35 ERROR: duplicate_trade_id: 48
+2026-11-29 23:10:35 ERROR: missing_buyer: 11
+2026-11-29 23:10:35 ERROR: missing_instrument_id: 88
+2026-11-29 23:10:35 ERROR: missing_seller: 22
+2026-11-29 23:10:35 INFO: ----Application Ended----
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:53:25 INFO: READING csv file: 
+2026-11-29 23:53:25 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 23:53:25 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 23:53:25 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:09 INFO: ----Application Started----
+2026-11-29 23:54:09 INFO: READING csv file: 
+2026-11-29 23:54:10 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-29 23:54:10 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-29 23:54:10 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:10 ERROR: price_outOf_range: 26
+2026-11-29 23:54:10 ERROR: non_iso_dates: 96
+2026-11-29 23:54:10 ERROR: negative_price: 23
+2026-11-29 23:54:10 ERROR: duplicate_trade_id: 48
+2026-11-29 23:54:10 ERROR: missing_buyer: 11
+2026-11-29 23:54:10 ERROR: missing_instrument_id: 88
+2026-11-29 23:54:10 ERROR: missing_seller: 22
+2026-11-29 23:54:10 INFO: ----Application Ended----
+2026-11-29 23:54:46 INFO: READING csv file: 
+2026-11-29 23:54:46 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-29 23:54:46 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-29 23:54:46 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:46 INFO: READING csv file: 
+2026-11-29 23:54:46 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-29 23:54:46 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:54:46 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:46 INFO: READING csv file: 
+2026-11-29 23:54:46 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-29 23:54:46 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-29 23:54:46 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:46 INFO: READING csv file: 
+2026-11-29 23:54:47 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-29 23:54:47 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-29 23:54:47 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:47 INFO: READING csv file: 
+2026-11-29 23:54:47 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-29 23:54:47 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-29 23:54:47 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:47 INFO: READING csv file: 
+2026-11-29 23:54:47 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-29 23:54:47 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-29 23:54:47 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-29 23:54:47 INFO: READING csv file: 
+2026-11-29 23:54:47 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-29 23:54:47 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-29 23:54:47 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:09:11 INFO: ----Application Started----
+2026-11-30 00:09:11 INFO: READING csv file: 
+2026-11-30 00:09:11 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-30 00:09:11 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-30 00:09:11 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:09:11 ERROR: price_outOf_range: 26
+2026-11-30 00:09:11 ERROR: non_iso_dates: 96
+2026-11-30 00:09:11 ERROR: negative_price: 23
+2026-11-30 00:09:11 ERROR: duplicate_trade_id: 48
+2026-11-30 00:09:11 ERROR: missing_buyer: 11
+2026-11-30 00:09:11 ERROR: missing_instrument_id: 88
+2026-11-30 00:09:11 ERROR: missing_seller: 22
+2026-11-30 00:09:11 INFO: ----Application Ended----
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:01 INFO: READING csv file: 
+2026-11-30 00:11:01 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-30 00:11:01 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-30 00:11:01 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:18 INFO: ----Application Started----
+2026-11-30 00:11:18 INFO: READING csv file: 
+2026-11-30 00:11:19 INFO: LOADED: 1000 rows, 9 cols from meridian_trades_small.csv
+2026-11-30 00:11:19 INFO: LOADED CLEAN TRADES: 974 rows, 9 cols after validation checks
+2026-11-30 00:11:19 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:19 ERROR: price_outOf_range: 26
+2026-11-30 00:11:19 ERROR: non_iso_dates: 96
+2026-11-30 00:11:19 ERROR: negative_price: 23
+2026-11-30 00:11:19 ERROR: duplicate_trade_id: 48
+2026-11-30 00:11:19 ERROR: missing_buyer: 11
+2026-11-30 00:11:19 ERROR: missing_instrument_id: 88
+2026-11-30 00:11:19 ERROR: missing_seller: 22
+2026-11-30 00:11:19 INFO: ----Application Ended----
+2026-11-30 00:11:48 INFO: READING csv file: 
+2026-11-30 00:11:48 INFO: LOADED: 5 rows, 9 cols from src\test\java\com\meridian\resources\clean_mock_trades.csv
+2026-11-30 00:11:48 INFO: LOADED CLEAN TRADES: 5 rows, 9 cols after validation checks
+2026-11-30 00:11:48 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:48 INFO: READING csv file: 
+2026-11-30 00:11:48 INFO: LOADED: 10 rows, 9 cols from src\test\java\com\meridian\resources\outOfRange_trades.csv
+2026-11-30 00:11:48 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-30 00:11:48 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:48 INFO: READING csv file: 
+2026-11-30 00:11:48 INFO: LOADED: 4 rows, 9 cols from src\test\java\com\meridian\resources\duplicate_trade_id.csv
+2026-11-30 00:11:48 INFO: LOADED CLEAN TRADES: 4 rows, 9 cols after validation checks
+2026-11-30 00:11:48 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:48 INFO: READING csv file: 
+2026-11-30 00:11:48 INFO: LOADED: 9 rows, 9 cols from src\test\java\com\meridian\resources\missing_trades.csv
+2026-11-30 00:11:48 INFO: LOADED CLEAN TRADES: 3 rows, 9 cols after validation checks
+2026-11-30 00:11:48 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:49 INFO: READING csv file: 
+2026-11-30 00:11:49 INFO: LOADED: 8 rows, 9 cols from src\test\java\com\meridian\resources\self_trades.csv
+2026-11-30 00:11:49 INFO: LOADED CLEAN TRADES: 8 rows, 9 cols after validation checks
+2026-11-30 00:11:49 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:49 INFO: READING csv file: 
+2026-11-30 00:11:49 INFO: LOADED: 7 rows, 9 cols from src\test\java\com\meridian\resources\invalid_reference.csv
+2026-11-30 00:11:49 INFO: LOADED CLEAN TRADES: 2 rows, 9 cols after validation checks
+2026-11-30 00:11:49 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv
+2026-11-30 00:11:49 INFO: READING csv file: 
+2026-11-30 00:11:49 INFO: LOADED: 22 rows, 9 cols from src\test\java\com\meridian\resources\invalid_trades.csv
+2026-11-30 00:11:49 INFO: LOADED CLEAN TRADES: 0 rows, 9 cols after validation checks
+2026-11-30 00:11:49 INFO: WRITING CLEAN DATA TO: output\clean_trades.csv

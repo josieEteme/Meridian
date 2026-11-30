@@ -1,0 +1,8 @@
+trade_id,instrument_id,instrument_type,trade_date,buyer,seller,quantity,price,trade_status
+TRD-1A2B3C4D5E,ZZZZ,Equity,2026-01-05,Alder Brokerage,Birch Securities,100,152.30,SETTLED
+TRD-2B3C4D5E6F,MRCX,ETF,2026-01-06,Cedar Capital,Alder Brokerage,250,98.45,PENDING
+TRD-3C4D5E6F7A,IGTC,Stock,2026-01-07,Birch Securities,Cedar Capital,500,101.20,EXECUTED
+TRD-4D5E6F7A8B,NXCM,Bond,2026-01-08,Alder Brokerage,Cedar Capital,300,47.85,DONE
+TRD-5E6F7A8B9C,EVST,Equity,2026-01-09,Cedar Capital,Birch Securities,400,120.00,settled
+TRD-6F7A8B9C0D,GLDT,ETF,2026-01-12,Alder Brokerage,Cedar Capital,200,88.10,SETTLED
+TRD-7A8B9C0D1E,FNDX,Bond,2026-01-13,Birch Securities,Alder Brokerage,750,100.50,PENDING
