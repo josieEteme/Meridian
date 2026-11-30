@@ -10,7 +10,7 @@ import java.nio.file.Path;
 import java.util.*;
 import java.io.*;  
 
-//Main class: Meridian/--validation command creation
+//MAIN CLASS: Handles meridian/--validation command creation and runs the pipeline
 @Command(name = "meridian", description = "Clean and validate trade data.")
 public class Main implements Runnable{
 
@@ -22,9 +22,10 @@ public class Main implements Runnable{
 
         if(validate){
 
-            Logger.info("Application Started");
-            
+            Logger.info("----Application Started----");
+
             Validation v = new Validation();
+
             try {
                 v.validate(Path.of("meridian_trades_small.csv"));
             } catch (IOException e) {
@@ -32,7 +33,7 @@ public class Main implements Runnable{
                 return;
             }
 
-            for (Map.Entry<String, Integer> entry : v.errors.errorCount.entrySet()) {
+            for (Map.Entry<String, Integer> entry : v.errorCount.entrySet()) {
                     
                 if(entry.getValue() > 0){
                     StringBuilder errorMessage = new StringBuilder(); 
@@ -43,6 +44,8 @@ public class Main implements Runnable{
                     Logger.error(errorMessage.toString());
                 }
             }
+
+            Logger.info("----Application Ended----");
 
         }
     }
