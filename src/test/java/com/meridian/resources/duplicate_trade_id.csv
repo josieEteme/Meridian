@@ -1,0 +1,5 @@
+trade_id,instrument_id,instrument_type,trade_date,buyer,seller,quantity,price,trade_status
+TRD-AAAAAAAAAA,MRCX,Equity,2026-01-05,Alder Brokerage,Birch Securities,100,152.30,SETTLED
+TRD-AAAAAAAAAA,IGTC,ETF,2026-01-06,Cedar Capital,Alder Brokerage,250,98.45,PENDING
+TRD-AAAAAAAAAA,NXCM,Bond,2026-01-07,Birch Securities,Cedar Capital,500,101.20,EXECUTED
+TRD-BBBBBBBBBB,EVST,Equity,2026-01-08,Alder Brokerage,Cedar Capital,300,47.85,SETTLED
