@@ -24,6 +24,11 @@
     </dependency>
     <dependency>
       <groupId>org.tinylog</groupId>
+      <artifactId>slf4j-tinylog</artifactId>
+      <version>2.7.0</version>
+    </dependency>
+    <dependency>
+      <groupId>org.tinylog</groupId>
       <artifactId>tinylog-api</artifactId>
       <version>2.7.0</version>
     </dependency>
