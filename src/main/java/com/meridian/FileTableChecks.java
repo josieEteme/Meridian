@@ -12,11 +12,11 @@ import org.apache.commons.csv.CSVParser;
 import org.apache.commons.csv.CSVRecord;
 import java.io.Reader;
 
-
+//FILE TABLE CHECKS CLASS: Checks raw file strucuture, handles file exceptions and checks table strcuture 
 public class FileTableChecks {  
 
     //CONSTANTS
-    private String[] FIELDS = {
+    private static String[] FIELDS = {
         "trade_id",
         "instrument_id",
         "instrument_type",
@@ -30,7 +30,7 @@ public class FileTableChecks {
 
 
     //FILE PATH CHECKS 
-    public void fileErrorChecks(Path csv_path){
+    public static void fileErrorChecks(Path csv_path){
         if (csv_path == null) {
         throw new IllegalArgumentException("CSV path is null");
         }
@@ -52,8 +52,8 @@ public class FileTableChecks {
         }
     }
 
-    //FILE ROW CHECK
-    public void checkFileRows(Path csv_path){
+    //RAW FILE CHECKS
+    public static void checkFileRows(Path csv_path){
 
         List<Long> badRows = new ArrayList<>();
         try (Reader reader = Files.newBufferedReader(csv_path);
@@ -80,7 +80,7 @@ public class FileTableChecks {
     }
 
     //TABLE STRUCTURE CHECKS
-    public void tableStructureChecks(Table table, Path csv_path){
+    public static void tableStructureChecks(Table table, Path csv_path){
 
         if(table.rowCount() == 0){
             throw new IllegalStateException("CSV has a header but no data rows: " + csv_path);
